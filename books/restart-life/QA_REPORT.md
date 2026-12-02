@@ -53,9 +53,11 @@
 
 本次完成 EPUB 包结构、XML、manifest、导航和本地链接检查，未在 Apple Books、Kindle 或其他独立阅读器中实测，因此不宣称已经完成这些阅读器的兼容性与重排验证。
 
-## 发布状态
+## 发布状态与远端核验
 
-截至本报告首次整理时，本地成品与 Release 附件已经生成；远端 Release 创建及附件下载核验结果将在实际发布后补记。
+[restart-life-v1.0 Release](https://github.com/njxshr/ruogu-books/releases/tag/restart-life-v1.0) 已于 2026-12-02 正式发布，标签指向出版提交 `50b1d5a5743ee9d7e7fb85b5ad53ec8a7678ff54`。
+
+发布前通过 GitHub 数据接口逐文件比较远端与本地：本次书籍及书房目录范围的 25 个目标文件，其 Git blob SHA 全部一致，书籍目录没有多余文件。发布后逐份下载 PDF、EPUB、Markdown 离线包和 `SHA256SUMS.txt`，四份附件的字节数、SHA-256 及逐字节比较均与本地一致。远端下载核验结果保存于本次发布工作记录 `tmp/restart-life-release-verification.json`。
 
 ## 范围限制
 
