@@ -44,6 +44,7 @@
 </tr>
 <tr>
 <td align="center" valign="top" width="33.33%"><a href="books/restraint/README.md"><img src="books/restraint/assets/preview/cover.jpg" alt="克制封面" width="170"></a><br><a href="books/restraint/README.md">克制</a></td>
+<td align="center" valign="top" width="33.33%"><a href="books/restart-life/README.md"><img src="books/restart-life/assets/preview/cover.jpg" alt="重启人生封面" width="170"></a><br><a href="books/restart-life/README.md">重启人生</a></td>
 </tr>
 </table>
 <!-- book-cover-gallery:end -->
@@ -62,6 +63,7 @@
 | [答案之后：AI 时代的专业判断](books/professional-judgment/README.md) | 从问题定义、证据核验到复核与责任的专业判断方法。 | [Markdown](books/professional-judgment/output/markdown/professional-judgment.md) · [PDF（52页）](https://github.com/njxshr/ruogu-books/releases/download/expanded-books-20261119-v1.1/professional-judgment.pdf) · [EPUB](https://github.com/njxshr/ruogu-books/releases/download/expanded-books-20261119-v1.1/professional-judgment.epub) · [离线包](https://github.com/njxshr/ruogu-books/releases/download/expanded-books-20261119-v1.1/professional-judgment-markdown.zip) |
 | [一人公司的真实边界](books/solo-company/README.md) | 用需求、报价、交付和完整账目检验个人经营的边界。 | [Markdown](books/solo-company/output/markdown/solo-company.md) · [PDF（54页）](https://github.com/njxshr/ruogu-books/releases/download/expanded-books-20261119-v1.1/solo-company.pdf) · [EPUB](https://github.com/njxshr/ruogu-books/releases/download/expanded-books-20261119-v1.1/solo-company.epub) · [离线包](https://github.com/njxshr/ruogu-books/releases/download/expanded-books-20261119-v1.1/solo-company-markdown.zip) |
 | [AI 原生销售：从工具提效到决策共创](books/ai-native-sales/README.md) | 从客户研究、价值验证到方案承诺与上线交接的协作方法。 | [Markdown](books/ai-native-sales/output/markdown/ai-native-sales.md) · [PDF（56页）](https://github.com/njxshr/ruogu-books/releases/download/expanded-books-20261119-v1.1/ai-native-sales.pdf) · [EPUB](https://github.com/njxshr/ruogu-books/releases/download/expanded-books-20261119-v1.1/ai-native-sales.epub) · [离线包](https://github.com/njxshr/ruogu-books/releases/download/expanded-books-20261119-v1.1/ai-native-sales-markdown.zip) |
+| [重启人生](books/restart-life/README.md) | 李钊著，若谷书房出版。用一日重启看清旧模式，再以三十天反馈建立持续行动系统。 | [Markdown](books/restart-life/output/markdown/重启人生.md) · [PDF（63页）](https://github.com/njxshr/ruogu-books/releases/download/restart-life-v1.0/restart-life.pdf) · [EPUB](https://github.com/njxshr/ruogu-books/releases/download/restart-life-v1.0/restart-life.epub) · [离线包](https://github.com/njxshr/ruogu-books/releases/download/restart-life-v1.0/restart-life-markdown.zip) |
 
 ## 2026-11-19 增订：九种短篇
 
