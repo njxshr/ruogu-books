@@ -1,0 +1,28 @@
+{
+  "title": "重启人生",
+  "subtitle": "从身份重塑到持续行动的一日方法论",
+  "author": "李钊",
+  "date": "2026-12-02",
+  "language": "zh-CN",
+  "description": "一本关于身份、隐藏目标、反馈与持续行动的实践手册：用一天看清旧模式，再用三十天建立可持续的改变系统。",
+  "identifier": "",
+  "output_basename": "重启人生",
+  "manuscript": "manuscript/book.md",
+  "page_size": "A5",
+  "edition": "第一版 · 1.0",
+  "publisher": "若谷书房",
+  "copyright": "© 2026 李钊 / 若谷书房。基于用户提供材料重新编写与扩写。",
+  "cover_label": "自我改变实践手册",
+  "cover_image": "",
+  "cover_background": "assets/cover-background.png",
+  "font_regular": "",
+  "font_bold": "",
+  "theme": {
+    "primary": "#17324D",
+    "secondary": "#2F6F73",
+    "accent": "#D99A3D",
+    "ink": "#1F2937",
+    "muted": "#667085",
+    "paper": "#F7F3EA"
+  }
+}
