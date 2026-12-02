@@ -1,6 +1,6 @@
 # 若谷书房上架记录
 
-记录更新日期：2026-11-19。
+记录更新日期：2026-12-02。
 
 本记录分别保存首批五本已有成品书的整理记录，以及新作《把办公 Agent 用起来》的制作与上架记录。
 
@@ -134,3 +134,13 @@ Git 仓库保存主稿、出版资源与 Markdown 在线阅读包。PDF、EPUB �
 十二本共生成 36 份阅读附件，总大小 22,163,928 字节，另生成按文件名排序的总 `SHA256SUMS.txt`。模拟人物、数字、复测与经营结果保留材料性质说明；新增方法和工作表不表示全部历史来源已重新独立核验。其他作品和既有发布记录保留。
 
 [十二本增订版 1.1 Release](https://github.com/njxshr/ruogu-books/releases/tag/expanded-books-20261119-v1.1) 已正式发布。十二本书已通过 Pull Request #2 以压缩合并方式同步到主分支，合并提交为 `4964ec480cd978176b095258c13560bb6c09e301`。合并后已比对主分支与本地的 677 份文件，路径与 Git blob SHA 全部一致。正式 Release 标签指向上述出版合并提交。36 份阅读附件和一份总校验表已逐份下载核对，文件名、大小、SHA-256 及逐字节比较均与本地一致。
+
+## 新作：《重启人生》
+
+2026-12-02 完成第一版 · 1.0 本地成书。作者李钊，出版单位若谷书房。全书四部分十二章、三个附录，含一日工作单、明日启动卡、三十天复盘模板和两张原创正文图示，PDF 共 63 页。书籍入口见 [README](books/restart-life/README.md)，在线阅读版见 [Markdown](books/restart-life/output/markdown/重启人生.md)。
+
+本书以用户提供的《2026 年，用一天重启人生》中文译稿为概念来源，原稿署名 Dan，重新设计结构并扩写。示例与复合案例不指向真实个人或经验证的效果数据；原稿引语未独立核验原始出版版本。本书作为自我观察与行动设计手册使用，不替代心理治疗、医学诊断或其他合格专业服务。
+
+本地检查记录：Markdown 阅读版 25,011 个字符、91 个标题、2 张正文图；PDF 63 页，未检出空白页，元数据作者为“李钊”；EPUB 32 个 manifest 项、90 个导航链接，29 个 XML 文件有效，120 个本地链接通过，`mimetype` 未压缩。内容定稿后查看全部 63 页联系表及重点原页；署名统一后重新渲染并复查封面、扉页和出版信息页。EPUB 未在 Apple Books、Kindle 等独立阅读器中实测。实际范围见 [QA_REPORT](books/restart-life/QA_REPORT.md)，编辑与制作记录见 [REVISION_LOG](books/restart-life/REVISION_LOG.md)，来源边界见 [SOURCES](books/restart-life/SOURCES.md)。
+
+本地附件已经生成：`restart-life.pdf`、`restart-life.epub`、`restart-life-markdown.zip` 与 `SHA256SUMS.txt`。正式 Release 和远端附件核验结果将在实际发布后补记。其他作品和既有上架记录保留。
