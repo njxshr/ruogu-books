@@ -1,0 +1,28 @@
+{
+  "title": "Google Antigravity 2.0 实机操作全书",
+  "subtitle": "谷歌反重力：从第一次对话到项目、权限、浏览器与自动化",
+  "author": "李钊",
+  "date": "2026-12-06",
+  "language": "zh-CN",
+  "description": "谷歌反重力：从第一次对话到项目、权限、浏览器与自动化",
+  "identifier": "",
+  "output_basename": "Google Antigravity 2.0 实机操作全书",
+  "manuscript": "manuscript/book.md",
+  "page_size": "A5",
+  "edition": "第一版",
+  "publisher": "若谷书房",
+  "copyright": "本书基于实机操作与公开资料编写，仅供学习参考。Google 与 Antigravity 名称及标识归其权利人所有。",
+  "cover_label": "",
+  "cover_image": "assets/cover-ruogu.png",
+  "cover_background": "assets/cover-background.png",
+  "font_regular": "",
+  "font_bold": "",
+  "theme": {
+    "primary": "#142B4A",
+    "secondary": "#176B87",
+    "accent": "#27C2C8",
+    "ink": "#172033",
+    "muted": "#64748B",
+    "paper": "#F5F7FA"
+  }
+}
