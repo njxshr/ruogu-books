@@ -162,3 +162,20 @@ ced5e10cb53cde62846e5580ef7fb33cbeedf04579f2bcf0a03e0c5fb746d830  books/ai-portr
 e49ad2be7d1def5745234ebdaa000089bb4412fbd0e0acd61b99ccaeceb87031  books/professional-judgment/output/markdown/professional-judgment.md
 6cdc3b7d591b8dd73470f3dcaea872d86fb191b450a7e7d311174b165bfe3d87  books/solo-company/output/markdown/solo-company.md
 166c0603bdcdc689443cb0dfeeae475c848e2e55fe7180175279c5c2bfe18feb  books/ai-native-sales/output/markdown/ai-native-sales.md
+b1414a437da31db92fea4ab4b836515b9a22343368efdfd71971802c1a2104a9  books/google-antigravity/output/markdown/Google Antigravity 2.0 实机操作全书.md
+7dbf4e84152472c58bd56a25b212173ec81e8d6bad7666629d44681a53afb218  books/google-antigravity/output/markdown/assets/001-01-home.jpg
+579bcf6bbd81c9f4093af272c0d7a84937a303e7df4c7161aede769473a1241c  books/google-antigravity/output/markdown/assets/002-02-create-project.jpg
+52ca6bfc774493de171d369505d37085328bb14b2be5d5af976c7a6aade072fd  books/google-antigravity/output/markdown/assets/003-03-project-home.jpg
+1f4a29657014c1ac195c3eabba7012c59308280ec47faefd0b924521f3e79cc7  books/google-antigravity/output/markdown/assets/004-04-model-menu.jpg
+e8835476d2a2a5dbfca5a240e6f4884a2228ec4d5afe7612701537ca09517ae5  books/google-antigravity/output/markdown/assets/005-05-permissions-menu.jpg
+d6c1615854122c2f7a31980d31a157570ee35fdfecfcc51b73644ad8a7604c27  books/google-antigravity/output/markdown/assets/006-06-add-context.jpg
+5d84ef68cff42821dde57b301a2af2b99d2ab3d21d870058d65c0074973dd3c6  books/google-antigravity/output/markdown/assets/007-07-slash-commands.jpg
+c6a5d619aa0a6c30df8067187e5219a2ff85cb10d76ae132938daa7c2ba75b1d  books/google-antigravity/output/markdown/assets/008-12-task-prompt.jpg
+88e367987e4445f782f6e79eb48308350becd5d82d7967d6eb3a18ea897110ef  books/google-antigravity/output/markdown/assets/009-13-task-running.jpg
+96a3e99a36d92c456d68ade82d8c1fe1fa3ae4bf65b306b91b33013b96223173  books/google-antigravity/output/markdown/assets/010-14-task-complete.jpg
+f01bc36f251eac5f032f0d8a0b280ec1c0162a4d1bb4d60e647e92747cf70589  books/google-antigravity/output/markdown/assets/011-15-overview.jpg
+d50cf9d2181072a61f196957282555561d90b503a7053e832e8035077f89b642  books/google-antigravity/output/markdown/assets/012-16-review-diff.jpg
+289dab8b8dc0ad420a6068a84b90a2fb022a54989e0e746cfd72bc59ea827bc5  books/google-antigravity/output/markdown/assets/013-08-plugins.jpg
+6a9e1ced20a51eb49415393d5939f0f9616c605e4b915f819cb4423899207e29  books/google-antigravity/output/markdown/assets/014-09-automations.jpg
+b36fb33a9ec090934d68f4bc513369b2044ef598ab4d34c2f1b3c1cbdfbea41b  books/google-antigravity/output/markdown/assets/015-10-settings-redacted.jpg
+8b57d5e17f5c5026a843ed2df1f57056bacb70a40f76ed8aaeabb4c805d227c0  books/google-antigravity/output/markdown/assets/016-11-shortcuts-redacted.jpg

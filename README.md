@@ -45,6 +45,7 @@
 <tr>
 <td align="center" valign="top" width="33.33%"><a href="books/restraint/README.md"><img src="books/restraint/assets/preview/cover.jpg" alt="克制封面" width="170"></a><br><a href="books/restraint/README.md">克制</a></td>
 <td align="center" valign="top" width="33.33%"><a href="books/restart-life/README.md"><img src="books/restart-life/assets/preview/cover.jpg" alt="重启人生封面" width="170"></a><br><a href="books/restart-life/README.md">重启人生</a></td>
+<td align="center" valign="top" width="33.33%"><a href="books/google-antigravity/README.md"><img src="books/google-antigravity/assets/preview/cover.jpg" alt="Google Antigravity 2.0 实机操作全书封面" width="170"></a><br><a href="books/google-antigravity/README.md">Google Antigravity 2.0 实机操作全书</a></td>
 </tr>
 </table>
 <!-- book-cover-gallery:end -->
@@ -64,6 +65,7 @@
 | [一人公司的真实边界](books/solo-company/README.md) | 用需求、报价、交付和完整账目检验个人经营的边界。 | [Markdown](books/solo-company/output/markdown/solo-company.md) · [PDF（54页）](https://github.com/njxshr/ruogu-books/releases/download/expanded-books-20261119-v1.1/solo-company.pdf) · [EPUB](https://github.com/njxshr/ruogu-books/releases/download/expanded-books-20261119-v1.1/solo-company.epub) · [离线包](https://github.com/njxshr/ruogu-books/releases/download/expanded-books-20261119-v1.1/solo-company-markdown.zip) |
 | [AI 原生销售：从工具提效到决策共创](books/ai-native-sales/README.md) | 从客户研究、价值验证到方案承诺与上线交接的协作方法。 | [Markdown](books/ai-native-sales/output/markdown/ai-native-sales.md) · [PDF（56页）](https://github.com/njxshr/ruogu-books/releases/download/expanded-books-20261119-v1.1/ai-native-sales.pdf) · [EPUB](https://github.com/njxshr/ruogu-books/releases/download/expanded-books-20261119-v1.1/ai-native-sales.epub) · [离线包](https://github.com/njxshr/ruogu-books/releases/download/expanded-books-20261119-v1.1/ai-native-sales-markdown.zip) |
 | [重启人生](books/restart-life/README.md) | 李钊著，若谷书房出版。用一日重启看清旧模式，再以三十天反馈建立持续行动系统。 | [Markdown](books/restart-life/output/markdown/重启人生.md) · [PDF（63页）](https://github.com/njxshr/ruogu-books/releases/download/restart-life-v1.0/restart-life.pdf) · [EPUB](https://github.com/njxshr/ruogu-books/releases/download/restart-life-v1.0/restart-life.epub) · [离线包](https://github.com/njxshr/ruogu-books/releases/download/restart-life-v1.0/restart-life-markdown.zip) |
+| [Google Antigravity 2.0 实机操作全书](books/google-antigravity/README.md) | 李钊著，若谷书房出版。以 16 张实机截图讲解谷歌反重力的项目、权限、浏览器、审查与自动化。 | [Markdown](books/google-antigravity/output/markdown/Google%20Antigravity%202.0%20实机操作全书.md) · [PDF（55页）](https://github.com/njxshr/ruogu-books/releases/download/google-antigravity-v1.0/google-antigravity.pdf) · [EPUB](https://github.com/njxshr/ruogu-books/releases/download/google-antigravity-v1.0/google-antigravity.epub) · [离线包](https://github.com/njxshr/ruogu-books/releases/download/google-antigravity-v1.0/google-antigravity-markdown.zip) |
 
 ## 2026-11-19 增订：九种短篇
 

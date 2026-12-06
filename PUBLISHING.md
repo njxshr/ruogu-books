@@ -144,3 +144,13 @@ Git 仓库保存主稿、出版资源与 Markdown 在线阅读包。PDF、EPUB �
 本地检查记录：Markdown 阅读版 25,011 个字符、91 个标题、2 张正文图；PDF 63 页，未检出空白页，元数据作者为“李钊”；EPUB 32 个 manifest 项、90 个导航链接，29 个 XML 文件有效，120 个本地链接通过，`mimetype` 未压缩。内容定稿后查看全部 63 页联系表及重点原页；署名统一后重新渲染并复查封面、扉页和出版信息页。EPUB 未在 Apple Books、Kindle 等独立阅读器中实测。实际范围见 [QA_REPORT](books/restart-life/QA_REPORT.md)，编辑与制作记录见 [REVISION_LOG](books/restart-life/REVISION_LOG.md)，来源边界见 [SOURCES](books/restart-life/SOURCES.md)。
 
 本地附件已经生成：`restart-life.pdf`、`restart-life.epub`、`restart-life-markdown.zip` 与 `SHA256SUMS.txt`。[restart-life-v1.0 Release](https://github.com/njxshr/ruogu-books/releases/tag/restart-life-v1.0) 已于 2026-12-02 正式发布，标签指向出版提交 `50b1d5a5743ee9d7e7fb85b5ad53ec8a7678ff54`。四份远端附件已逐份下载核对，字节数、SHA-256 及逐字节比较均与本地一致；本次 25 个目标文件的远端 Git blob SHA 也与本地一致。其他作品和既有上架记录保留。
+
+## 新作：《Google Antigravity 2.0 实机操作全书》
+
+2026-12-06 完成第一版 · 1.0 成书与署名、封面修订。作者李钊，出版单位若谷书房。全书含前言、十二章、四个附录与结语，16 张实机截图，PDF 共 55 页。书籍入口见 [README](books/google-antigravity/README.md)，在线阅读版见 [Markdown](books/google-antigravity/output/markdown/Google%20Antigravity%202.0%20实机操作全书.md)。
+
+本书以本机 Antigravity 2.0 独立桌面应用为主线，结合 Google 官方文档与第三方教程，实际创建并核验单文件“专注计时器”案例。浏览器按钮交互未写成已测试通过。封面去除“实机截图版”和日期，副标题增加“谷歌反重力”，并加入若谷书房及指定说明文字。
+
+本地检查记录：Markdown 阅读版 21,573 个字符、92 个标题、16 张图片；PDF 55 页，未检出空白页，元数据作者为“李钊”；EPUB 40 个 manifest 项、92 个导航链接，23 个 XML／XHTML 文件有效，内部链接与锚点通过，`mimetype` 未压缩。实际检查范围见 [QA_REPORT](books/google-antigravity/QA_REPORT.md)，修订记录见 [REVISION_LOG](books/google-antigravity/REVISION_LOG.md)，来源边界见 [SOURCES](books/google-antigravity/SOURCES.md)。
+
+本地附件已经生成：`google-antigravity.pdf`、`google-antigravity.epub`、`google-antigravity-markdown.zip` 与 `SHA256SUMS.txt`，ZIP 完整性通过。拟使用 `google-antigravity-v1.0` Release 提供下载；正式发布与远端核验结果在完成后再补记。
