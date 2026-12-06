@@ -153,4 +153,4 @@ Git 仓库保存主稿、出版资源与 Markdown 在线阅读包。PDF、EPUB �
 
 本地检查记录：Markdown 阅读版 21,573 个字符、92 个标题、16 张图片；PDF 55 页，未检出空白页，元数据作者为“李钊”；EPUB 40 个 manifest 项、92 个导航链接，23 个 XML／XHTML 文件有效，内部链接与锚点通过，`mimetype` 未压缩。实际检查范围见 [QA_REPORT](books/google-antigravity/QA_REPORT.md)，修订记录见 [REVISION_LOG](books/google-antigravity/REVISION_LOG.md)，来源边界见 [SOURCES](books/google-antigravity/SOURCES.md)。
 
-本地附件已经生成：`google-antigravity.pdf`、`google-antigravity.epub`、`google-antigravity-markdown.zip` 与 `SHA256SUMS.txt`，ZIP 完整性通过。拟使用 `google-antigravity-v1.0` Release 提供下载；正式发布与远端核验结果在完成后再补记。
+本地附件已经生成：`google-antigravity.pdf`、`google-antigravity.epub`、`google-antigravity-markdown.zip` 与 `SHA256SUMS.txt`，ZIP 完整性通过。[google-antigravity-v1.0 Release](https://github.com/njxshr/ruogu-books/releases/tag/google-antigravity-v1.0) 已于 2026-12-06 正式发布，非草稿、非预发布，标签指向提交 `d86921fa429c7ba1707683cd43c1b04688b5f3f2`。四份远端附件已逐份下载核对，字节数、SHA-256 及逐字节比较均与本地一致。封面补齐提交 `dec3f6524a3b00ad7779d8888a4484fb1aa91410` 的核验中，本书 43 个目录文件与根目录 5 个更新文件，共 48 个目标文件的远端 Git blob SHA 及大小均与该核验时点的本地文件一致。详细附件校验值与检查边界见 [QA_REPORT](books/google-antigravity/QA_REPORT.md)。其他作品和既有上架记录保留。
