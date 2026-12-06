@@ -26,4 +26,18 @@
 
 ## 发布附件
 
-本地生成 `google-antigravity.pdf`、`google-antigravity.epub`、`google-antigravity-markdown.zip` 与 `SHA256SUMS.txt`。Markdown 离线包包含 17 个文件，ZIP 完整性通过。远端上传后的核验结果以实际上传与下载检查为准，不在本地检查阶段预先记为完成。
+本地生成 `google-antigravity.pdf`、`google-antigravity.epub`、`google-antigravity-markdown.zip` 与 `SHA256SUMS.txt`。Markdown 离线包包含 17 个文件，ZIP 完整性通过。
+
+## GitHub 发布核验
+
+- [google-antigravity-v1.0 Release](https://github.com/njxshr/ruogu-books/releases/tag/google-antigravity-v1.0) 已于 2026-12-06 正式发布，非草稿、非预发布；标签指向提交 `d86921fa429c7ba1707683cd43c1b04688b5f3f2`。
+- 四份附件均通过公开接口确认状态为 `uploaded`；重新下载后，文件大小、SHA-256 及逐字节比较均与本地一致：
+
+| 附件 | 字节数 | SHA-256 |
+| --- | ---: | --- |
+| `google-antigravity.pdf` | 4,655,660 | `e8698143dac03bf73da3f9d88f8a03d18c8859e1c742d93ab87753bedf66c817` |
+| `google-antigravity.epub` | 2,425,599 | `00e32e29ca628dfd7672171ed3704d3c4ba7e717f46afeb77cb48427db3286a6` |
+| `google-antigravity-markdown.zip` | 2,048,541 | `12ada75b7a7c177da86d1697d36f871a0e9ea47926395abd852d3a002f20e6eb` |
+| `SHA256SUMS.txt` | 277 | `684e7918884d41cc6fb790b5c89917df5e22c4ebf1d90e708bd12b69bad36c98` |
+
+- 封面补齐提交 `dec3f6524a3b00ad7779d8888a4484fb1aa91410` 的远端 Git 树未截断；本书 43 个目录文件和根目录 5 个更新文件，共 48 个目标文件的 Git blob SHA 及大小均与该核验时点的本地文件一致。
